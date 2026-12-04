@@ -199,7 +199,7 @@ void Editor::Update()
 		}
 		else if (dots[i].Rect.rightPressed())
 		{
-			dots[i].Color = Palette::White;
+			dots[i].Color = backgroundColor;
 		}
 	}
 }
