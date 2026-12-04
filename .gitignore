@@ -420,3 +420,6 @@ stw_LicensePlateMaker/App/res/work/LicensePlate.xml
 stw_LicensePlateMaker/App/res/work/lp.mesh
 stw_LicensePlateMaker/App/res/GamePath.txt
 stw_LicensePlateMaker/App/res/work/LicensePlate.bin
+
+# Temporary work files
+stw_LicensePlateMaker/App/res/work/
