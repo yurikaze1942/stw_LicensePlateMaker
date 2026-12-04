@@ -1,4 +1,4 @@
-# 次バージョン計画 (TODO)
+# 次バージョン計画 - v0.2 (TODO)
 
 項目ごとにブランチを切って、上から順に小分けに進めるためのタスクリストです。
 
@@ -19,7 +19,7 @@
 - [ ] **CreateProcess のコマンドライン引数修正** (`fix/create-process-buffer`)
   - 一時文字列の `.c_str()` キャストをやめ、書き換え可能なバッファ（`std::wstring` 等）を渡す
 
-## Phase 2: 設定・データ定義の整理
+### Phase 2: 設定・データ定義の整理
 - [ ] **プレート定義・サイズ定義の整理** (`refactor/plate-config`)
   - `Config::ChangeSize` やプレート一覧のハードコードをテーブル化（または外部ファイル化）する
 - [ ] **リソースパスの定数化** (`refactor/resource-paths`)
